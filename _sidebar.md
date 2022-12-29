@@ -1,4 +1,6 @@
-*  [Home](./home)
-*  [Manage Projects](./Manage-Projects)
-*  Example
-   *  [Example1](./example)
+Welcome to the RJTechGa-wiki!
+
+*  [Home](./_sidebar.md)
+*  [Manage Projects](./ManageProjects)
+*  Projects
+   *  [IntelligentFridge](./IntelligentFridge)
