@@ -1,6 +1,4 @@
-Welcome to the RJTechGa-wiki!
-
-*  [Home](./_sidebar.md)
+*  [Home](./Home)
 *  [Manage Projects](./ManageProjects)
 *  Projects
    *  [IntelligentFridge](./IntelligentFridge)
